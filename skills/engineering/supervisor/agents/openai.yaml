@@ -1,0 +1,5 @@
+interface:
+  display_name: "Supervisor"
+  short_description: "Run a ticket set with a parallel sub-agent fleet"
+policy:
+  allow_implicit_invocation: false
